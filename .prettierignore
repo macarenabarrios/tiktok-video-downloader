@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+.yarn/
+
+# Build outputs
+dist/
+build/
+cdk.out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
